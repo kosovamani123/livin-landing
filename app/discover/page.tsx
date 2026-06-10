@@ -71,6 +71,10 @@ export default function DiscoverPage() {
             >
               ⚙ Filters
             </button>
+            <Link href="/financial"
+              className="text-[#2E86AB] hover:text-[#4aa8cc] text-sm transition-colors hidden md:block">
+              Readiness Hub →
+            </Link>
             <Link href="/"
               className="text-white/40 hover:text-white/70 text-sm transition-colors hidden md:block">
               ← Home
