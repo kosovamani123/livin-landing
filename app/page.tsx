@@ -70,6 +70,7 @@ export default function Home() {
             <a href="#vision" className="hover:text-white transition-colors">Vision</a>
             <a href="#pillars" className="hover:text-white transition-colors">Platform</a>
             <a href="#market" className="hover:text-white transition-colors">Market</a>
+            <a href="/discover" className="hover:text-white transition-colors text-[#2E86AB]">Try Discovery →</a>
             <a href="#waitlist" className="hover:text-white transition-colors">Investors</a>
           </div>
           <a href="#waitlist"
@@ -107,13 +108,13 @@ export default function Home() {
             ))}
           </div>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="#waitlist"
+            <a href="/discover"
               className="bg-[#2E86AB] hover:bg-[#247496] text-white font-semibold px-8 py-4 rounded-xl text-lg transition-all hover:shadow-[0_0_40px_rgba(46,134,171,0.4)]">
-              Join the Waitlist
+              Try Discovery Engine →
             </a>
-            <a href="#pillars"
+            <a href="#waitlist"
               className="border border-white/20 hover:border-white/40 text-white/80 hover:text-white font-medium px-8 py-4 rounded-xl text-lg transition-all">
-              Explore the Platform →
+              Join the Waitlist
             </a>
           </div>
         </div>
