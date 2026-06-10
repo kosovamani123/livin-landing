@@ -72,6 +72,7 @@ export default function Home() {
             <a href="#market" className="hover:text-white transition-colors">Market</a>
             <a href="/discover" className="hover:text-white transition-colors text-[#2E86AB]">Try Discovery →</a>
             <a href="/financial" className="hover:text-white transition-colors">Readiness Hub</a>
+            <a href="/neighborhood" className="hover:text-white transition-colors">Neighborhoods</a>
             <a href="#waitlist" className="hover:text-white transition-colors">Investors</a>
           </div>
           <a href="#waitlist"
